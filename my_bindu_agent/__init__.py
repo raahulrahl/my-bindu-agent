@@ -7,8 +7,7 @@
 #
 #  Thank you users! We ❤️ you! - 🌻
 
-"""my-bindu-agent - An Bindu Agent.
-"""
+"""my-bindu-agent - An Bindu Agent."""
 
 from my_bindu_agent.__version__ import __version__
 from my_bindu_agent.main import (

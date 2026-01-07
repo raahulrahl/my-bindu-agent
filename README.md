@@ -32,7 +32,7 @@
 
 ---
 
-> **🌐 Join the Internet of Agents**  
+> **🌐 Join the Internet of Agents**
 > Register your agent at [bindus.directory](https://bindus.directory) to make it discoverable worldwide and enable agent-to-agent collaboration. **It takes 2 minutes and unlocks the full potential of your agent.**
 
 ---
@@ -105,12 +105,16 @@ Follow the prompts:
 ### 3️⃣ Create GitHub Repository
 
 # Initialize git repository and commit your code
+```bash
 git init -b main
 git add .
 git commit -m "Initial commit"
+```
 
 # Create repository on GitHub and push (replace with your GitHub username)
-gh repo create bindu-wizard/my-bindu-agent --public --source=. --remote=origin --push
+```bash
+gh repo create raahulrahl/my-bindu-agent --public --source=. --remote=origin --push
+git remote set-url origin https://github.com/raahulrahl/my-bindu-agent.git
 ```
 
 **Alternative: Manual creation**
@@ -118,8 +122,9 @@ gh repo create bindu-wizard/my-bindu-agent --public --source=. --remote=origin -
 2. Don't initialize with README (you already have one)
 3. Then run:
 ```bash
-git remote add origin https://github.com/bindu-wizard/my-bindu-agent.git
+git remote add origin https://github.com/raahulrahl/my-bindu-agent.git
 git push -u origin main
+```
 
 ---
 
