@@ -1,0 +1,27 @@
+services:
+  my_bindu_agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: my_bindu_agent
+    ports:
+      - "3773:3773"
+    environment:
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+      
+
+    env_file:
+      - .env
+    volumes:
+      - ./my_bindu_agent:/app/my_bindu_agent
+      - ./agent_config.json:/app/agent_config.json
+    restart: unless-stopped
+    networks:
+      - my_bindu_agent-network
+    
+
+networks:
+  my_bindu_agent-network:
+    driver: bridge
+
+
