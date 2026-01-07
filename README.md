@@ -11,14 +11,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bindu-wizard/my-bindu-agent/actions/workflows/main.yml?query=branch%3Amain">
-    <img src="https://img.shields.io/github/actions/workflow/status/bindu-wizard/my-bindu-agent/main.yml?branch=main" alt="Build status">
+  <a href="https://github.com/raahulrahl/my-bindu-agent/actions/workflows/main.yml?query=branch%3Amain">
+    <img src="https://img.shields.io/github/actions/workflow/status/raahulrahl/my-bindu-agent/main.yml?branch=main" alt="Build status">
   </a>
-  <a href="https://codecov.io/gh/bindu-wizard/my-bindu-agent">
-    <img src="https://codecov.io/gh/bindu-wizard/my-bindu-agent/branch/main/graph/badge.svg" alt="codecov">
+  <a href="https://codecov.io/gh/raahulrahl/my-bindu-agent">
+    <img src="https://codecov.io/gh/raahulrahl/my-bindu-agent/branch/main/graph/badge.svg" alt="codecov">
   </a>
-  <a href="https://img.shields.io/github/license/bindu-wizard/my-bindu-agent">
-    <img src="https://img.shields.io/github/license/bindu-wizard/my-bindu-agent" alt="License">
+  <a href="https://img.shields.io/github/license/raahulrahl/my-bindu-agent">
+    <img src="https://img.shields.io/github/license/raahulrahl/my-bindu-agent" alt="License">
   </a>
 </p>
 
@@ -39,9 +39,9 @@
 
 ## 📚 Quick Links
 
-- 📖 **[Full Documentation](https://bindu-wizard.github.io/my-bindu-agent/)**
-- 💻 **[GitHub Repository](https://github.com/bindu-wizard/my-bindu-agent/)**
-- 🐛 **[Report Issues](https://github.com/bindu-wizard/my-bindu-agent/issues)**
+- 📖 **[Full Documentation](https://raahulrahl.github.io/my-bindu-agent/)**
+- 💻 **[GitHub Repository](https://github.com/raahulrahl/my-bindu-agent/)**
+- 🐛 **[Report Issues](https://github.com/raahulrahl/my-bindu-agent/issues)**
 - 💬 **[Join Discord](https://discord.gg/3w5zuYUuwt)**
 - 🌐 **[Agent Directory](https://bindus.directory)**
 
@@ -288,7 +288,7 @@ uvx cookiecutter https://github.com/getbindu/create-bindu-agent.git
 </p>
 
 <p align="center">
-  <a href="https://github.com/bindu-wizard/my-bindu-agent">⭐ Star this repo</a> •
+  <a href="https://github.com/raahulrahl/my-bindu-agent">⭐ Star this repo</a> •
   <a href="https://discord.gg/3w5zuYUuwt">💬 Join Discord</a> •
   <a href="https://docs.getbindu.com">📚 Bindu Docs</a>
 </p>

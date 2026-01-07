@@ -1,11 +1,11 @@
 site_name: my-bindu-agent
-repo_url: https://github.com/bindu-wizard/my-bindu-agent
-site_url: https://bindu-wizard.github.io/my-bindu-agent
+repo_url: https://github.com/raahulrahl/my-bindu-agent
+site_url: https://raahulrahl.github.io/my-bindu-agent
 site_description: A Bindu AI agent for intelligent task handling
 site_author: Bindu Sunflower
 edit_uri: edit/main/docs/
-repo_name: bindu-wizard/my-bindu-agent
-copyright: Maintained by <a href="https://bindu-wizard.com">bindu-wizard</a>.
+repo_name: raahulrahl/my-bindu-agent
+copyright: Maintained by <a href="https://raahulrahl.com">raahulrahl</a>.
 
 nav:
   - Home: index.md
@@ -41,7 +41,7 @@ theme:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/bindu-wizard/my-bindu-agent
+      link: https://github.com/raahulrahl/my-bindu-agent
     - icon: fontawesome/brands/python
       link: https://pypi.org/project/my-bindu-agent
 

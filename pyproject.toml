@@ -28,9 +28,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://bindu-wizard.github.io/my-bindu-agent/"
-Repository = "https://github.com/bindu-wizard/my-bindu-agent"
-Documentation = "https://bindu-wizard.github.io/my-bindu-agent/"
+Homepage = "https://raahulrahl.github.io/my-bindu-agent/"
+Repository = "https://github.com/raahulrahl/my-bindu-agent"
+Documentation = "https://raahulrahl.github.io/my-bindu-agent/"
 
 [dependency-groups]
 dev = [

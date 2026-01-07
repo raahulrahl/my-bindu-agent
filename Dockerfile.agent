@@ -33,7 +33,7 @@ LABEL org.opencontainers.image.title="my-bindu-agent"
 LABEL org.opencontainers.image.description="A Bindu AI agent for intelligent task handling"
 LABEL org.opencontainers.image.authors="Bindu Sunflower <bindu.builder@getbindu.com>"
 LABEL org.opencontainers.image.version="1.0.0"
-LABEL org.opencontainers.image.source="https://github.com/bindu-wizard/my-bindu-agent"
+LABEL org.opencontainers.image.source="https://github.com/raahulrahl/my-bindu-agent"
 LABEL org.opencontainers.image.licenses="MIT"
 
 # Copy app + venv from builder
